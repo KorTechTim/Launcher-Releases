@@ -2,7 +2,8 @@
 
 # 테크팀 게임 서버 구동기
 
-친구들과 키운 팰, 바다 건너 지은 발헤임 기지, 공들여 만든 마인크래프트 마을. 다음에 접속해서도 같은 월드에서 만나고 싶은 분들을 위해 테크팀이 게임 서버 구동기와 설치 가이드를 만듭니다.
+테크팀채널에서 자체 개발된 T2윈도우 구동기, T2 구글클라우드 구동기를 다운로드 받는 곳 입니다.
+
 
 **[구동기 릴리스](https://github.com/KorTechTim/Launcher-Releases/releases) · [테크팀 유튜브](https://www.youtube.com/@kortechtim) · [디스코드 커뮤니티](https://discord.com/invite/EHXHTgB94n)**
 
